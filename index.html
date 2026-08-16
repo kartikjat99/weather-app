@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-container">
+
+        <h1>🌤️ Weather App</h1>
+
+        <p class="subtitle">
+            Check the current weather of any city
+        </p>
+
+
+        <!-- Search -->
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityName"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+            
+
+            <button id="locationBtn"         class="location-btn">
+             📍 Use Current Location
+             </button>
+        </div>
+
+
+        <!-- Weather Information -->
+
+        <div id="secondDiv" class="weather-card">
+
+            <!-- City -->
+
+            <h2 id="city">
+                City Name
+            </h2>
+
+
+            <!-- Main Weather -->
+
+            <div class="main-weather">
+
+                <div class="weather-icon">
+                    🌤️
+                </div>
+
+                <div>
+
+                    <div id="temperature" class="temperature">
+                        --°C
+                    </div>
+
+                    <p id="weather">
+                        Weather
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Weather Details -->
+
+            <div class="weather-details">
+
+                <!-- Humidity -->
+
+                <div class="detail-box">
+
+                    <span class="detail-icon">
+                        💧
+                    </span>
+
+                    <div>
+                        <p>Humidity</p>
+
+                        <h3 id="humidity">
+                            --%
+                        </h3>
+                    </div>
+
+                </div>
+
+
+                <!-- Wind -->
+
+                <div class="detail-box">
+
+                    <span class="detail-icon">
+                        💨
+                    </span>
+
+                    <div>
+                        <p>Wind Speed</p>
+
+                        <h3 id="wind">
+                            -- m/s
+                        </h3>
+                    </div>
+
+                </div>
+
+
+                <!-- Feels Like -->
+
+                <div class="detail-box">
+
+                    <span class="detail-icon">
+                        🌡️
+                    </span>
+
+                    <div>
+                        <p>Feels Like</p>
+
+                        <h3 id="feelsLike">
+                            --°C
+                        </h3>
+                    </div>
+
+                </div>
+
+
+                <!-- Pressure -->
+
+                <div class="detail-box">
+
+                    <span class="detail-icon">
+                        🔵
+                    </span>
+
+                    <div>
+                        <p>Pressure</p>
+
+                        <h3 id="pressure">
+                            -- hPa
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
